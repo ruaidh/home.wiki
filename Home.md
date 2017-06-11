@@ -46,9 +46,16 @@ Fatal Error: 10
 ## 28/5/2017
 Three things today...
 
-1. Luis' video on API Gateways a la Oracle
+1. Luis' video on [API Gateways a la Oracle](https://www.youtube.com/watch?v=N1s0JesUj3U&index=13&list=PLTwx5YGQHdjlLm8BP5l0Zig6BL6YUn2-6&spfreload=1)
 2. alternative to ESXi for the BRIX - Hyper-v 2012
 3. Mule: anypoint studio
     http://blogs.perficient.com/integrate/2016/09/27/download-earlier-versions-of-mule-studio-or-servers/
     https://mule-studio.s3.amazonaws.com/6.1.1-U1/AnypointStudio-for-win-32bit-6.1.1-201609131828.zip
     (works well for 64bit too!)
+
+## 11/6/2017
+More links:
+ - Good [definition of cloud services](http://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf)
+ - [microservices introduction in four parts](https://auth0.com/blog/introduction-to-microservices-part-4-dependencies/) (including recommendation to use systemd for running services)
+
+
