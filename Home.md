@@ -20,7 +20,6 @@ Installed PostgreSQL 9.6 on port 5432
 and also psqlODBC drivers
 and also psqlJDBC drivers
 
-
 gogs configuration:
 db:localhost:5432
 dbuser: postgres/postgres
@@ -39,9 +38,14 @@ Started GitHub account (@ruaidh) and apiary
 
 ## 27/5/2017
 More BRIX trouble shooting:
-https://blog.arrington.me/2016/updating-the-bios-on-gigabyte-brix-gb-bsi5h-6200/
 
-Fatal Error: 10
+Error loading /tools.t00
+Compressed MD5: *checksum
+Decompressed MD5: *checksum
+Fatal error: 10 (Out of resources)
+
+could this be the answer?
+https://blog.arrington.me/2016/updating-the-bios-on-gigabyte-brix-gb-bsi5h-6200/
 
 ## 28/5/2017
 Three things today...
@@ -55,4 +59,5 @@ More links:
  - Good [definition of cloud services](http://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf)
  - [microservices introduction in four parts](https://auth0.com/blog/introduction-to-microservices-part-4-dependencies/) (including recommendation to use systemd for running services)
 
-
+## 16/8/2017
+long absence away.  returned to the "Fatal Error: 10" issue
