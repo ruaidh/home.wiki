@@ -59,5 +59,9 @@ More links:
  - Good [definition of cloud services](http://nvlpubs.nist.gov/nistpubs/Legacy/SP/nistspecialpublication800-145.pdf)
  - [microservices introduction in four parts](https://auth0.com/blog/introduction-to-microservices-part-4-dependencies/) (including recommendation to use systemd for running services)
 
-## 16/8/2017
-long absence away.  returned to the "Fatal Error: 10" issue
+## 18/8/2017
+long absence away.  returned to the "Fatal Error: 10" issue... Solved! By upgrading BIOS to v F5, as per:
+https://blog.arrington.me/2016/updating-the-bios-on-gigabyte-brix-gb-bsi5h-6200/
+(but with this image: http://download.gigabyte.eu/FileList/BIOS/brix_bios_tb3_i5_f5.zip)
+
+Unfortunately getting "Chipset initialization failed." when the ESXi tries to run.  seems to happens at VMKApci load.  Asked for [help on virten.net](http://www.virten.net/2016/05/esxi-installation-on-nuc6i7kyk-fails-with-fatal-error-10-out-of-resources/), but no-one seems interested, so am going to give up and try Hyper-V.
