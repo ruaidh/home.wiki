@@ -1,5 +1,3 @@
-# Reading List
-
 Learning resources for cloud, microservices and fast-cycle integration...
 
 Luis' blog:  
