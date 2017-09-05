@@ -71,7 +71,7 @@ Failed Hyper-v 2008 :-(  ([[Process I followed|HyperV-2008-USB-Install]]).  Out 
 28/08/2017
 Installed VM workstation (to access VMPlayer). Created new VM for to Install ubuntu, 16.04 desktop  
 * 2GB, 1 cpu/2 cores, 25GB  
-* bridged networking (which Replicate physical network connection state.)
+* bridged networking (and replicate network state to renew IP)
 * USB 2.0
 
 Initial Setup and useful commands:  
