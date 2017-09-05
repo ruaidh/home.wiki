@@ -59,14 +59,14 @@ More links:
  - [microservices introduction in four parts](https://auth0.com/blog/introduction-to-microservices-part-4-dependencies/) (including recommendation to use systemd for running services)
 
 ## 18/08/2017
-long absence away.  returned to the "Fatal Error: 10" issue... Solved! By upgrading BIOS to v F5, as per:
-https://blog.arrington.me/2016/updating-the-bios-on-gigabyte-brix-gb-bsi5h-6200/
+long absence away.  returned to the "Fatal Error: 10" issue... Solved! By upgrading BIOS to v F5, as per:  
+https://blog.arrington.me/2016/updating-the-bios-on-gigabyte-brix-gb-bsi5h-6200/  
 (but with this image: http://download.gigabyte.eu/FileList/BIOS/brix_bios_tb3_i5_f5.zip)
 
-Unfortunately getting "Chipset initialization failed." when the ESXi tries to run.  seems to happens at VMKApci load.  Asked for [help on virten.net](http://www.virten.net/2016/05/esxi-installation-on-nuc6i7kyk-fails-with-fatal-error-10-out-of-resources/), but no-one seems interested, so am going to give up and try Hyper-V.
+Unfortunately getting "Chipset initialization failed." when the ESXi tries to run.  Seems to happens at VMKApci load.  Asked for [help on virten.net](http://www.virten.net/2016/05/esxi-installation-on-nuc6i7kyk-fails-with-fatal-error-10-out-of-resources/), but no-one seems interested, so am going to give up and try Hyper-V.
 
 ## 22/08/2017
-Failed Hyper-v 2008 :-(  [(Process courtesy of )|HyperV-2008-USB-Install]
+Failed Hyper-v 2008 :-(  [(Process I followed)|HyperV-2008-USB-Install]].  Out of time now.
 
 28/08/2017
 Installed VM workstation (to access VMPlayer). Created new VM for to Install ubuntu, 16.04 desktop  
