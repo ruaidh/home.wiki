@@ -11,7 +11,7 @@ Learning resources for cloud, microservices and fast-cycle integration...
 [Smartbear](https://blog.smartbear.com/apis/delving-into-the-microservices-architecture/)  
 
 ### Microservice Practice
-
+[Smartbear Practical](https://smartbear.com/solutions/microservices/)
 ## Solid Food
 
 [Agile Guru and all-round looper](http://alistair.cockburn.us/)  
