@@ -66,7 +66,7 @@ https://blog.arrington.me/2016/updating-the-bios-on-gigabyte-brix-gb-bsi5h-6200/
 Unfortunately getting "Chipset initialization failed." when the ESXi tries to run.  Seems to happens at VMKApci load.  Asked for [help on virten.net](http://www.virten.net/2016/05/esxi-installation-on-nuc6i7kyk-fails-with-fatal-error-10-out-of-resources/), but no-one seems interested, so am going to give up and try Hyper-V.
 
 ## 22/08/2017
-Failed Hyper-v 2008 :-(  [(Process I followed)|HyperV-2008-USB-Install]].  Out of time now.
+Failed Hyper-v 2008 :-(  [[(Process I followed)|HyperV-2008-USB-Install]].  Out of time now.
 
 28/08/2017
 Installed VM workstation (to access VMPlayer). Created new VM for to Install ubuntu, 16.04 desktop  
