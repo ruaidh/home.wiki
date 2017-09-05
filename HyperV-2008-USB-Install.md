@@ -20,7 +20,7 @@ select vdisk file=c:\hvvhd\hyperV.vhd
 detach vdisk   
 exit  
 
-3.  
+3.  Prep the new disk:  
 select disk <UFD disk number>  
 clean  
 create partition primary  
@@ -30,7 +30,7 @@ format quick fs=ntfs
 assign letter=z  
 exit 
 
-4.
+4.  Copy binaries to the USB stick:  
 copy c:\hvvhd\hyperV2008.vhd z:  
 cd ..\BCDBoot  
 bootsect /nt60 z: /force /mbr  
