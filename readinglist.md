@@ -12,7 +12,12 @@ Learning resources for cloud, microservices and fast-cycle integration...
 
 ### Microservice Practice
 [Smartbear Practical](https://smartbear.com/solutions/microservices/)
+
 ## Solid Food
 
 [Agile Guru and all-round looper](http://alistair.cockburn.us/)  
 
+## Other Tutorials
+
+[Tom Johnson's Swagger Tutorial|https://idratherbewriting.com/learnapidoc/pubapis_swagger.html#swagger-overview]  
+also links to other Swagger implementations
