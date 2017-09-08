@@ -19,5 +19,5 @@ Learning resources for cloud, microservices and fast-cycle integration...
 
 ## Other Tutorials
 
-[Tom Johnson's Swagger Tutorial|https://idratherbewriting.com/learnapidoc/pubapis_swagger.html#swagger-overview]  
+[Tom Johnson's Swagger Tutorial|(-https://idratherbewriting.com/learnapidoc/pubapis_swagger.html#swagger-overview)
 also links to other Swagger implementations
