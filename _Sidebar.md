@@ -1,4 +1,4 @@
-###Quick Links**
+###Quick Links###
 
 **Domain**  
 [[APIARY|apiary]]  
@@ -10,4 +10,4 @@
 
 **Cheat Sheets**  
 [[Linux|linuxCheatSheet]]  
-[Markdown]|(https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
+[Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)  
