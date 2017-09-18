@@ -167,8 +167,6 @@ C:\_dev\tools\springboot> git clone https://github.com/spring-guides/gs-spring-b
 
 2. cd gs-spring-boot/initial
 
-### Spring boot! ###
-
 (roughly)
 
 `C:\_dev\liveHome\gs-spring-boot\initial>mkdir spring-boot-demo`
@@ -181,24 +179,35 @@ C:\_dev\tools\springboot> git clone https://github.com/spring-guides/gs-spring-b
 `c:\_dev>curl localhost:8080`
 `Greetings from Spring Boot!`
 
-RECIPE: Fast TTD of a Simple Microservice with Springboot
 
-### 12/09/2017 ###
-At last, Brix is running!
+### RECIPE: Fast TTD of a Simple Microservice with Springboot ###
 
-brix (mem/sdd) + hdmi compatible monitor + usb keyboard (no mouse!) + ethernet connection to your internet connected router  
-Note: Mouse required to operate hyper-v
 
-RECIPE - create windows 10 iso
+## 12/09/2017 ##
+At last, Brix is running!  
 
-http://www.microsoft.com/en-us/software-download/windows10ISO
-1. get keydownload tool from the above link
-This is very cool.  you just select the version of windows (10n pro 64-bit for the brix, 'N' for europe => no media player)
-2. plug in and choose boot override - USB (not the EFI)
-3. restart
-(hung on restart for me so, ctrl+alt+del
-4. register with new microsoft username
-5. enable hyper-v
+brix (mem/sdd) + hdmi compatible monitor + usb keyboard (no mouse!) + ethernet connection to your internet connected router   (Note: Mouse required to operate hyper-v cos the key-operated UI design is arse)
 
-## last good night :)
-http://wccftech.com/download-windows-10-iso/
+### RECIPE - create windows 10 (with hyper-v) iso ###
+Environment:
+	Windows 32-bit
+	(Optional)
+Prerequisites:
+	RECIPE: Git client (https://git-scm.com/download/win)
+Dependencies:
+	(Optional) Windows 10 licence key
+Knowledge:
+References:
+	http://wccftech.com/download-windows-10-iso/
+	http://www.microsoft.com/en-us/software-download/windows10ISO
+
+1. get download/install tool from the above link  
+This is very cool.  you just select the version of windows (10n pro 64-bit for the brix, 'N' for europe => no media player)  
+2. plug in and choose boot override - USB (not the EFI)  
+3. restart  
+(hung on restart for me so, ctrl+alt+del)  
+4. register with new microsoft username  
+5. enable hyper-v  
+
+Thank you and good night :)
+
