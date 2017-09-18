@@ -124,7 +124,7 @@ More VMWare player fun.  Installed Centos 7 workstation... Stark!
 `umount: /run/media/roryg/VMware Tools: target is busy.`  
 `(In some cases useful info about processes that use`  
 `the device is found by lsof(8) or fuser(1))`  
-`eject: unmount of `/run/media/roryg/VMware Tools' failed`  
+`eject: unmount of '/run/media/roryg/VMware Tools' failed`  
 `Eject Failed:  If possible manually eject the Tools installer from the guest `  
 `cdrom mounted at /run/media/roryg/VMware Tools before canceling tools install `  
 `on the host.`  
